@@ -1,9 +1,6 @@
 """
-build_tema_diagrams.py - діаграми до звітів з тем 15 і 16 (у стилі ваших діаграм).
-
 Запуск:  python build_tema_diagrams.py
-Потрібно: uml_kit.py поруч (тільки стандартна бібліотека, Python 3.13).
-Результат: папка diagrams_tema/ з файлами SVG і captions.txt (підписи до рисунків).
+Потрібно: uml_kit.py
 """
 from __future__ import annotations
 
