@@ -1,8 +1,6 @@
 """
-build_lab06_diagrams.py - діаграми до звіту з практичної роботи №6 (у стилі ваших діаграм).
-
 Запуск:  python build_lab06_diagrams.py
-Потрібно: uml_kit.py поруч. Результат: папка diagrams_lab06/ (SVG + captions.txt).
+Потрібно: uml_kit.py поруч.
 """
 from __future__ import annotations
 
