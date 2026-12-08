@@ -1,11 +1,9 @@
 """
-lab06_core.py - обчислення для практичної роботи №6 (без tkinter, тому легко перевіряти).
+lab06_core.py - обчислення
 
 * Raster       - програмний растр (аналог Canvas.Pixels) з режимами пера і стилями пензля;
 * astroid_points, arc_angles, round_rect_points - геометрія фігур;
 * curve_points, function_samples, make_view, nice_ticks - дані для графіків.
-
-Python 3.13, тільки стандартна бібліотека.
 """
 from __future__ import annotations
 
