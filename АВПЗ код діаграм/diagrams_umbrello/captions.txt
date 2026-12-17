@@ -1,0 +1,44 @@
+01_use_case.svg
+  Варіанти використання для студента, викладача та адміністратора.
+  Джерело: АВПЗ, ЛР №2; перелік UC01–UC15 з архіву
+
+02_application_classes.svg
+  Класи Python-застосунку, пакунки, атрибути, операції та зв'язки.
+  Джерело: Фактичні класи avpz_app/ui.py, services.py, database.py, code_runner.py та models.py
+
+03_sequence_submission.svg
+  Повідомлення між UI, сервісом, базою даних та локальним виконавцем коду.
+  Джерело: Вихідний код LearningService.submit_solution() та CodeRunner.check()
+
+04_activity_checking.svg
+  Послідовність дій, рішення та альтернативні результати локальної перевірки.
+  Джерело: Вихідний код LearningService та CodeRunner; обмеження локального runner описані в README
+
+05_attempt_states.svg
+  Стани спроби та події, що переводять її до відповідного результату.
+  Джерело: Вихідний код CodeRunner.check() та таблиця attempts
+
+06_er_learning_content.svg
+  Сутності курсів, тем, матеріалів, завдань і навчальних призначень.
+  Джерело: Фактична схема SQLite: avpz_app/database.py
+
+07_er_attempts_results.svg
+  Спроби студентів і деталізація результатів кожного тестового випадку.
+  Джерело: Фактична схема SQLite: таблиці attempts, test_cases, test_results
+
+08_er_progress_feedback.svg
+  Збереження виконання завдань і повідомлень студентів.
+  Джерело: Фактична схема SQLite: таблиці progress та feedback
+
+09_component_architecture.svg
+  Компоненти фактичної локальної реалізації та їхні інтерфейси.
+  Джерело: Реалізовані модулі avpz_app/ui.py, services.py, database.py та code_runner.py
+
+10_deployment_local.svg
+  Фізичне розміщення локальної програми, бази SQLite та процесу перевірки.
+  Джерело: Фактична конфігурація main.py / avpz_app
+
+11_target_web_architecture.svg
+  Цільова клієнт-серверна модель майбутньої вебверсії. Запроєктовано, не реалізовано у поточному прототипі.
+  Джерело: SRS v1.0; не реалізовано у локальному прототипі
+
